@@ -1,7 +1,8 @@
-const CACHE_NAME = 'fleet-moto-v1';
+const CACHE_NAME = 'fleet-moto-v3';
 const APP_SHELL = [
     './',
     './index.html',
+    './styles/style.css',
     './app.js',
     './supabase-config.js',
     './manifest.webmanifest',
