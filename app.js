@@ -141,7 +141,7 @@ const modules = {
         ]
     },
     users: {
-        label: 'Utilizadores', special: 'users', columns: ['email', 'full_name', 'role', 'active'],
+        label: 'Técnicos', special: 'users', columns: ['email', 'full_name', 'role', 'active'],
         fields: [
             { name: 'email', label: 'Email', type: 'email', required: true },
             { name: 'password', label: 'Palavra-passe inicial / nova palavra-passe', type: 'password', required: true },
